@@ -310,50 +310,29 @@ checksum = "sha256:3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea508069
 url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip"
 
 [[tools.regctl]]
-version = "0.11.7"
+version = "0.12.0"
 backend = "aqua:regclient/regclient/regctl"
-specifiers = ["0.11.7"]
+specifiers = ["0.12.0"]
 
 [tools.regctl."platforms.linux-arm64"]
-checksum = "sha256:9f349bab5c407ac04f3dabf99c7c7a6b0f9e9723c23f2775380e804d02c6dbb9"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-arm64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897956"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-arm64-musl"]
-checksum = "sha256:9f349bab5c407ac04f3dabf99c7c7a6b0f9e9723c23f2775380e804d02c6dbb9"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-arm64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897956"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-x64"]
-checksum = "sha256:3737fbbdd791e04e7a831640b681f3397a376498e80e2ad9b1b2d27296f239bc"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897960"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-x64-musl"]
-checksum = "sha256:3737fbbdd791e04e7a831640b681f3397a376498e80e2ad9b1b2d27296f239bc"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-linux-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897960"
 provenance = "cosign"
 
 [tools.regctl."platforms.macos-arm64"]
-checksum = "sha256:8ac077a1eeb834d3053714e86ccbd838d0da46567df8cd7c2695d1a19135bf60"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-darwin-arm64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897975"
 provenance = "cosign"
 
 [tools.regctl."platforms.macos-x64"]
-checksum = "sha256:20029e87c51ce621275a9438cd441bd7ba5ebdda0c3b649c6c010d57fd99049d"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-darwin-amd64"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897978"
 provenance = "cosign"
 
 [tools.regctl."platforms.windows-x64"]
-checksum = "sha256:70f195ff4923082340738c796880864f66a296e6c5d3296bf743310653ad761f"
-url = "https://github.com/regclient/regclient/releases/download/v0.11.7/regctl-windows-amd64.exe"
-url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/660897921"
 provenance = "cosign"
 
 [[tools.shellcheck]]
