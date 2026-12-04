@@ -6,7 +6,7 @@ FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:ec71379920ae661882910d95c58388
 COPY --from=ghcr.io/fluxcd/flux-cli:v2.10.1 /usr/local/bin/flux /usr/local/bin/flux
 COPY --from=docker.io/alpine/helm:4.1.1 /usr/bin/helm /usr/local/bin/helm
 COPY --from=ghcr.io/sigstore/cosign/cosign:v3.1.6 /ko-app/cosign /usr/local/bin/cosign
-COPY --from=ghcr.io/home-operations/flate:0.8.1 /flate /usr/local/bin/flate
+COPY --from=ghcr.io/home-operations/flate:0.8.2 /flate /usr/local/bin/flate
 
 # droast ignore=DF002
 USER root
