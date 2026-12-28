@@ -315,24 +315,45 @@ backend = "aqua:regclient/regclient/regctl"
 specifiers = ["0.12.1"]
 
 [tools.regctl."platforms.linux-arm64"]
+checksum = "sha256:b26f2e3dfee27037291766f2b43ad5f7d83f2799bc8829e35b3899ea91f4b3ad"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-arm64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700577"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-arm64-musl"]
+checksum = "sha256:b26f2e3dfee27037291766f2b43ad5f7d83f2799bc8829e35b3899ea91f4b3ad"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-arm64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700577"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-x64"]
+checksum = "sha256:8dce4cda2c628b0eda89665f7dbaf7fbbeeef0a9cd4b248a31d310ecad447fe6"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700551"
 provenance = "cosign"
 
 [tools.regctl."platforms.linux-x64-musl"]
+checksum = "sha256:8dce4cda2c628b0eda89665f7dbaf7fbbeeef0a9cd4b248a31d310ecad447fe6"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-linux-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700551"
 provenance = "cosign"
 
 [tools.regctl."platforms.macos-arm64"]
+checksum = "sha256:99c705ee27a8efedda3563252348c220562343c46d994505bf8b1a44018620f9"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-darwin-arm64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700464"
 provenance = "cosign"
 
 [tools.regctl."platforms.macos-x64"]
+checksum = "sha256:65baac3922477fd7c2d50bc67c1c983deec789c9da96e30d521b1ddaf52eb7f7"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-darwin-amd64"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700442"
 provenance = "cosign"
 
 [tools.regctl."platforms.windows-x64"]
+checksum = "sha256:9a661dce89655d77a26010e6490ce7f11da04830adc6110e015b20f33fe83e67"
+url = "https://github.com/regclient/regclient/releases/download/v0.12.1/regctl-windows-amd64.exe"
+url_api = "https://api.github.com/repos/regclient/regclient/releases/assets/948700784"
 provenance = "cosign"
 
 [[tools.shellcheck]]
