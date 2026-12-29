@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:b16070ea8c32ec0059f729a9951fbfe0377db4666ffcb6958eafb6b9741c5d39
+FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:a264d48dcffe106e7a287f6959b7670606d34b451e3740c8121b64f90efdce2d
 
 # Install packages from other images
 COPY --from=ghcr.io/fluxcd/flux-cli:v2.10.2 /usr/local/bin/flux /usr/local/bin/flux
