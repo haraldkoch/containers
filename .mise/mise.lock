@@ -50,51 +50,51 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606619"
 provenance = "github-attestations"
 
 [[tools."github:immanuwell/dockerfile-roast"]]
-version = "1.10.0"
+version = "1.11.0"
 backend = "github:immanuwell/dockerfile-roast"
-specifiers = ["1.10.0"]
+specifiers = ["1.11.0"]
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.linux-arm64"]
-checksum = "sha256:cc360b29e43cb0de046cfa3230b6ebb4f5234b62e0d21acc853896cb5d9991cf"
+checksum = "sha256:8eebb445a991262f51587b9ba476bd7895b7ff0f7151636b649233466e10b8af"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-linux-arm64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702260"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-linux-arm64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138895"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.linux-arm64-musl"]
-checksum = "sha256:cc360b29e43cb0de046cfa3230b6ebb4f5234b62e0d21acc853896cb5d9991cf"
+checksum = "sha256:8eebb445a991262f51587b9ba476bd7895b7ff0f7151636b649233466e10b8af"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-linux-arm64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702260"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-linux-arm64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138895"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.linux-x64"]
-checksum = "sha256:57a5756718423fe3346e4db7aaf324291e4e336819a2f221070b4936b011a4de"
+checksum = "sha256:da64edeb880959a989f981f7e0e2c4803deebf9a9addc980511c67fa095023f2"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-linux-x86_64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702251"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-linux-x86_64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138896"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.linux-x64-musl"]
-checksum = "sha256:57a5756718423fe3346e4db7aaf324291e4e336819a2f221070b4936b011a4de"
+checksum = "sha256:da64edeb880959a989f981f7e0e2c4803deebf9a9addc980511c67fa095023f2"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-linux-x86_64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702251"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-linux-x86_64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138896"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.macos-arm64"]
-checksum = "sha256:c4ba176c493b1077f9a0bd137656f284c43dc4d26b939e2f2b7e7aa0dbe93e7e"
+checksum = "sha256:e9a96f1ec07c7e8d320ead61de07553d34625a4bfb7b1ed2e639e64574975bcf"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-macos-arm64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702254"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-macos-arm64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138879"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.macos-x64"]
-checksum = "sha256:f448e5861679139dddc4af125b3a788bb917ce6f609e8fb1655efaa8e5c851ff"
+checksum = "sha256:20f019c94abffb76136679e471f4fcef68e90bfb15d29fbaf21377d31841c593"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-macos-x86_64"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702261"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-macos-x86_64"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138894"
 
 [tools."github:immanuwell/dockerfile-roast"."platforms.windows-x64"]
-checksum = "sha256:34f3c92861936cd5e8544f80e46eaa70d80466218993d483c3c82ae3b74bff1c"
+checksum = "sha256:4cedec37f1340fd92f76d5e563085b38c4f533651d48a30b94234b115dcc1077"
 checksum_source = "mise-versions"
-url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.10.0/droast-windows-x86_64.exe"
-url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/932702255"
+url = "https://github.com/immanuwell/dockerfile-roast/releases/download/1.11.0/droast-windows-x86_64.exe"
+url_api = "https://api.github.com/repos/immanuwell/dockerfile-roast/releases/assets/967138899"
 
 [[tools."github:oxc-project/oxc"]]
 version = "0.85.0"
